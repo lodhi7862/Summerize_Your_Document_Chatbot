@@ -1,0 +1,22 @@
+{
+  "job_id": "57322506911741b99a286eb671d68ef5",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "error",
+  "progress": 100,
+  "summary": null,
+  "metadata": {
+    "file_path": "storage\\jobs\\57322506911741b99a286eb671d68ef5\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6
+  },
+  "error": "Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/models/gemini-2.5-flash:generateContent?key=AIzaSyB-dV3CUG4pvtjIYHCREaSmJQ0U7bPBe7Y'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+}

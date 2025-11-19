@@ -1,0 +1,38 @@
+{
+  "job_id": "166b72535dd74d7faacee450aed608d9",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "Level 1 (L1) support and networking are crucial for business continuity and minimizing downtime in modern IT environments. L1 support serves as the initial point of contact for technical issues, handling basic troubleshooting and escalating complex problems. Networking ensures seamless data delivery and connectivity across various environments. When L1 support and networking collaborate effectively, incident resolution times decrease substantially, and proactive monitoring enhances network performance. FingTap Solutions offers tailored L1 support and networking services focused on rapid incident triage, security, performance, and clear escalation pathways to improve operational predictability and reduce downtime."
+      }
+    ],
+    "synthesized": "Level 1 (L1) support and networking are crucial for business continuity and minimizing downtime in modern IT environments. L1 support serves as the initial point of contact for technical issues, handling basic troubleshooting and escalating complex problems. Networking ensures seamless data delivery and connectivity across various environments. When L1 support and networking collaborate effectively, incident resolution times decrease substantially, and proactive monitoring enhances network performance. FingTap Solutions offers tailored L1 support and networking services focused on rapid incident triage, security, performance, and clear escalation pathways to improve operational predictability and reduce downtime.",
+    "word_count": 1346,
+    "provider": "gemini",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\166b72535dd74d7faacee450aed608d9\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "gemini"
+  },
+  "error": null
+}

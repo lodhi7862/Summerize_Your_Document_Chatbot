@@ -1,0 +1,38 @@
+{
+  "job_id": "788a43769c5a456e86e4243d9c6117d8",
+  "filename": "test_short_upload.txt",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text"
+      }
+    ],
+    "synthesized": "DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text. DocSummarize sample text",
+    "word_count": 150,
+    "provider": "fallback",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\788a43769c5a456e86e4243d9c6117d8\\test_short_upload.txt",
+    "stored_filename": "test_short_upload.txt",
+    "content_type": "text/plain",
+    "size_mb": 0.0,
+    "summary_mode": "short",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "short",
+      "provider": "auto"
+    },
+    "word_count": 150,
+    "page_count": null,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "fallback"
+  },
+  "error": null
+}

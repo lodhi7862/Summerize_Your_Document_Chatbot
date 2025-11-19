@@ -1,0 +1,38 @@
+{
+  "job_id": "7a7eeedb11a24e268e1944fcb50c876e",
+  "filename": "JAAI-V3N2-41.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "Difference between Traditional AI and Agentic AI\nAI Tools for Agentic AI\nKey Attributes Traditional AI Agentic AI Agentic AI Capabilities\nAgentic AI Advantages\n• Breaking complex\nproblems into\nmanageable steps • Time-saving in\nRecognizes\n• Evaluate multiple decision-making\ncomplex\nAdvanced Follows potential solutions GitHub Copilot, • Enhanced\nscenarios and\nReasoning & predefined • Consider long-term Tabnine, IBM problem-solving\ndevelops\nPlanning pathways implications of Watson capabilities\nmulti-step\ndecisions • Improved\nstrategies\n• Adapt plans based on strategic planning\nchanging\ncircumstances\n• Understands broader\nbusiness context and\ngoals\n• Increased\n• Takes initiative to\nActively works efficiency\nsolve problems\nProactive, Goal- towards Salesforce Einstein, • Proactive\nResponds to proactively\nOriented achieving OpenAI’s GPT-4, problem-solving\ninputs • Makes independent\nIntelligence defined Microsoft Copilot • Goal alignment\ndecisions aligned\nobjectives and\nwith objectives\nprioritization\n• Balances multiple\npriorities and\nconstraints\n• Learns from outcomes\nof its decisions\n• Enhanced\n• Refines strategies\nadaptability\nContinuous Limited to Evolves based on performance\nTensorFlow, • Continuous\nSelf-Learning & pattern through data\nPyTorch, DataRobot improvement\nAdaptation recognition experience • Adapts to changing\n• Better decision-\nbusiness conditions\nmaking\n• Improves decision-\nmaking over time\n• Interfaces with\nmultiple business\nsystems\n• Seamless\n• Coordinates with\nIntegrates collaboration\nEffortless human teams\nOperates within deeply with • Transparency in\nIntegration and effectively Asana, Monday.com,\ndefined existing actions\nHuman • Maintains Jira\nworkflows enterprise • Enhanced\nCollaboration transparency in\nsystems integration with\ndecision-making\nexisting systems\n• Provides clear\nreasoning for its\nactions\nTable 1 illustrates the key differences between Traditional AI and Agentic AI, highlighting their respective\ncapabilities and advantages. Matrices of A"
+      }
+    ],
+    "synthesized": "Difference between Traditional AI and Agentic AI\nAI Tools for Agentic AI\nKey Attributes Traditional AI Agentic AI Agentic AI Capabilities\nAgentic AI Advantages\n• Breaking complex\nproblems into\nmanageable steps • Time-saving in\nRecognizes\n• Evaluate multiple decision-making\ncomplex\nAdvanced Follows potential solutions GitHub Copilot, • Enhanced\nscenarios and\nReasoning & predefined • Consider long-term Tabnine, IBM problem-solving\ndevelops\nPlanning pathways implications of Watson capabilities\nmulti-step\ndecisions • Improved\nstrategies\n• Adapt plans based on strategic planning\nchanging\ncircumstances\n• Understands broader\nbusiness context and\ngoals\n• Increased\n• Takes initiative to\nActively works efficiency\nsolve problems\nProactive, Goal- towards Salesforce Einstein, • Proactive\nResponds to proactively\nOriented achieving OpenAI’s GPT-4, problem-solving\ninputs • Makes independent\nIntelligence defined Microsoft Copilot • Goal alignment\ndecisions aligned\nobjectives and\nwith objectives\nprioritization\n• Balances multiple\npriorities and\nconstraints\n• Learns from outcomes\nof its decisions\n• Enhanced\n• Refines strategies\nadaptability\nContinuous Limited to Evolves based on performance\nTensorFlow, • Continuous\nSelf-Learning & pattern through data\nPyTorch, DataRobot improvement\nAdaptation recognition experience • Adapts to changing\n• Better decision-\nbusiness conditions\nmaking\n• Improves decision-\nmaking over time\n• Interfaces with\nmultiple business\nsystems\n• Seamless\n• Coordinates with\nIntegrates collaboration\nEffortless human teams\nOperates within deeply with • Transparency in\nIntegration and effectively Asana, Monday.com,\ndefined existing actions\nHuman • Maintains Jira\nworkflows enterprise • Enhanced\nCollaboration transparency in\nsystems integration with\ndecision-making\nexisting systems\n• Provides clear\nreasoning for its\nactions\nTable 1 illustrates the key differences between Traditional AI and Agentic AI, highlighting their respective\ncapabilities and advantages. Matrices of A",
+    "word_count": 3670,
+    "provider": "openrouter",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\7a7eeedb11a24e268e1944fcb50c876e\\JAAI-V3N2-41.pdf",
+    "stored_filename": "JAAI-V3N2-41.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 1.21,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 3670,
+    "page_count": 9,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

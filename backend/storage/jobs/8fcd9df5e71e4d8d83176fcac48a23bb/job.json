@@ -1,0 +1,38 @@
+{
+  "job_id": "8fcd9df5e71e4d8d83176fcac48a23bb",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "This document emphasizes the importance of integrating Level 1 (L1) support and networking for reliable IT operations. L1 support serves as the initial point of contact for technical issues, while networking ensures seamless data delivery across environments. The synergy between these two functions is crucial for rapid incident resolution and maintaining optimal system performance. An effective L1 + Networking program includes standard operating procedures, tiered escalation, centralized ticketing, network telemetry access, and continuous training. FingTap Solutions offers tailored L1 support frameworks and networking services focused on security, performance, and rapid incident resolution."
+      }
+    ],
+    "synthesized": "This document emphasizes the importance of integrating Level 1 (L1) support and networking for reliable IT operations. L1 support serves as the initial point of contact for technical issues, while networking ensures seamless data delivery across environments. The synergy between these two functions is crucial for rapid incident resolution and maintaining optimal system performance. An effective L1 + Networking program includes standard operating procedures, tiered escalation, centralized ticketing, network telemetry access, and continuous training. FingTap Solutions offers tailored L1 support frameworks and networking services focused on security, performance, and rapid incident resolution.",
+    "word_count": 1346,
+    "provider": "gemini",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\8fcd9df5e71e4d8d83176fcac48a23bb\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "short",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "short",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "gemini"
+  },
+  "error": null
+}

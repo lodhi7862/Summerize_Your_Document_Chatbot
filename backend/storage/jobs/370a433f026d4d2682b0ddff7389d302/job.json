@@ -1,0 +1,38 @@
+{
+  "job_id": "370a433f026d4d2682b0ddff7389d302",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "**PROFILE**  \nA Python developer specializing in full-stack applications and AI-driven solutions. Expertise spans Django/Flask frameworks, RAG systems (FAISS, Sentence-Transformers), and seamless LLM integrations (GroqCloud, Ollama). Focused on scalable architectures, user-centric design, and end-to-end project delivery—from OCR-backed chatbots to e-commerce platforms.\n\n---\n\n**PROFESSIONAL EXPERIENCE**  \n**Predictive-lab** (Islamabad | Oct 2024–Present)  \n*Junior Developer*  \n- **Talk with Your PDF**: Built a RAG chatbot using Django, pytesseract OCR, FAISS for search, and GroqCloud's Gemma2-9B model.  \n- **University Assistant**: Flask-based system combining MiniLM embeddings with Ollama's DeepSeek-R1 for context-aware responses and live CSV feedback.  \n- **Car Parts E-commerce**: Full-featured Django platform with auth, cart/order flows, admin dashboards, and responsive templates.  \n\n**Zong HQ CMPak** (Islamabad | Jun–Sep 2024)  \n*Software Developer*  \n- **Task Management System**: ASP.NET Core CRUD app with EF Core (MySQL) and cURL API integration.  \n- **PhotoDownloader**: C# tool using cURL and Razor Pages for batch image downloads with logging.  \n\n**Self-Development Projects** (2024–Present)  \n- AI automation (Selenium for restaurant data extraction).  \n- Static e-commerce site (HTML/CSS/JS).  \n\n**Szabist Islamabad**  \n- **AR Kids Dictionary**: Unity3D/C# Firebase-integrated app (Final Year Project).  \n\n---\n\n**TECHNICAL EXPERTISE**  \n- **Frameworks**: Django, Flask, ASP.NET Core  \n- **AI/ML**: FAISS, Sentence-Transformers (mpnet, MiniLM), GroqCloud, Ollama  \n- **Languages**: Python, C#, JavaScript, SQL  \n- **Tools**: Git, Docker, pytesseract, Selenium  \n- **Frontend**: HTML/CSS, Bootstrap, Django Templates  \n\n---\n\n**EDUCATION**  \n- **BSc Computer Science** (SZABIST Islamabad | 2020–2024)  \n- **Ongoing**: Agentic AI (Air University), Cyber Security (NAVTTC)  \n\n---\n\n**LANGUAGES & SKILLS**  \n- Urdu (Native), English (Proficient)  \n- Proficient in cloud deployment, REST APIs, and full-stack testing.  \n\n---  \n*Structured for clarity, prioritizing key technologies and project outcomes without embellishment.*"
+      }
+    ],
+    "synthesized": "**PROFILE**  \nA Python developer specializing in full-stack applications and AI-driven solutions. Expertise spans Django/Flask frameworks, RAG systems (FAISS, Sentence-Transformers), and seamless LLM integrations (GroqCloud, Ollama). Focused on scalable architectures, user-centric design, and end-to-end project delivery—from OCR-backed chatbots to e-commerce platforms.\n\n---\n\n**PROFESSIONAL EXPERIENCE**  \n**Predictive-lab** (Islamabad | Oct 2024–Present)  \n*Junior Developer*  \n- **Talk with Your PDF**: Built a RAG chatbot using Django, pytesseract OCR, FAISS for search, and GroqCloud's Gemma2-9B model.  \n- **University Assistant**: Flask-based system combining MiniLM embeddings with Ollama's DeepSeek-R1 for context-aware responses and live CSV feedback.  \n- **Car Parts E-commerce**: Full-featured Django platform with auth, cart/order flows, admin dashboards, and responsive templates.  \n\n**Zong HQ CMPak** (Islamabad | Jun–Sep 2024)  \n*Software Developer*  \n- **Task Management System**: ASP.NET Core CRUD app with EF Core (MySQL) and cURL API integration.  \n- **PhotoDownloader**: C# tool using cURL and Razor Pages for batch image downloads with logging.  \n\n**Self-Development Projects** (2024–Present)  \n- AI automation (Selenium for restaurant data extraction).  \n- Static e-commerce site (HTML/CSS/JS).  \n\n**Szabist Islamabad**  \n- **AR Kids Dictionary**: Unity3D/C# Firebase-integrated app (Final Year Project).  \n\n---\n\n**TECHNICAL EXPERTISE**  \n- **Frameworks**: Django, Flask, ASP.NET Core  \n- **AI/ML**: FAISS, Sentence-Transformers (mpnet, MiniLM), GroqCloud, Ollama  \n- **Languages**: Python, C#, JavaScript, SQL  \n- **Tools**: Git, Docker, pytesseract, Selenium  \n- **Frontend**: HTML/CSS, Bootstrap, Django Templates  \n\n---\n\n**EDUCATION**  \n- **BSc Computer Science** (SZABIST Islamabad | 2020–2024)  \n- **Ongoing**: Agentic AI (Air University), Cyber Security (NAVTTC)  \n\n---\n\n**LANGUAGES & SKILLS**  \n- Urdu (Native), English (Proficient)  \n- Proficient in cloud deployment, REST APIs, and full-stack testing.  \n\n---  \n*Structured for clarity, prioritizing key technologies and project outcomes without embellishment.*",
+    "word_count": 726,
+    "provider": "openrouter",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\370a433f026d4d2682b0ddff7389d302\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

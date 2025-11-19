@@ -1,0 +1,22 @@
+{
+  "job_id": "746456f6f0fa4857a8d3900a4d4813a7",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "error",
+  "progress": 100,
+  "summary": null,
+  "metadata": {
+    "file_path": "storage\\jobs\\746456f6f0fa4857a8d3900a4d4813a7\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6
+  },
+  "error": "Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyA4qARyMiiga-AVaGSZFww6CsoTvCoadkQ'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+}

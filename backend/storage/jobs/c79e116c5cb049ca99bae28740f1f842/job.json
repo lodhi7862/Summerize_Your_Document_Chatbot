@@ -1,0 +1,38 @@
+{
+  "job_id": "c79e116c5cb049ca99bae28740f1f842",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "**STRUCTURED SUMMARY**  \n\n**Overview**  \nM Faisal Lodhi is a Pakistani developer specializing in AI-integrated applications and full-stack solutions. With expertise in Python, Django, Flask, and ASP.NET Core, he designs systems that combine semantic search (FAISS, Sentence-Transformers) and LLMs (GroqCloud, Ollama) with scalable architectures and user-centric interfaces.  \n\n**Key Projects**  \n1. **Talk with Your PDF**: Built a Django app using OCR (pytesseract), \"smart\" text chunking, and FAISS vector search to generate RAG-based answers via Gemma2-9b-it LLM. Achieves millisecond response times.  \n2. **University Assistant**: Flask-based tool with MiniLM embeddings for semantic retrieval and Ollama’s DeepSeek-R1 LLM for structured answers. Includes live CSV feedback loops.  \n3. **Car Parts E-commerce**: Full-stack Django platform with auth, cart/order workflows, and admin dashboards.  \n4. **Task Management System**: ASP.NET Core CRUD app with MySQL and cURL API integration for user management.  \n\n**Technical Expertise**  \n- **Frameworks**: Django, Flask, ASP.NET Core  \n- **AI/ML**: FAISS, Sentence-Transformers (mpnet, MiniLM), RAG, LLMs (GroqCloud, Ollama)  \n- **Tools**: Git, Docker, Firebase  \n- **Languages**: Python, C#, JavaScript, SQL  \n\n**Education**  \n- **BSc Computer Science**: SZABIST Islamabad (2020–2024)  \n- **Agentic AI Certification**: Air University (Ongoing)  \n- **Cyber Security Training**: NAVTCC (Ongoing)  \n\n**Additional Skills**  \n- Proficient in HTML/CSS, Bootstrap, Postgres, and Java.  \n- Languages: Urdu (native), English.  \n\n**Deployment & Testing**  \nConfigured WSGI servers, unit/integration testing (Django apps), and session-based workflows for scalable production.  \n\n---  \n**Word count**: ~200 | **Focus**: Technical depth, project highlights, and AI/ML integration."
+      }
+    ],
+    "synthesized": "**STRUCTURED SUMMARY**  \n\n**Overview**  \nM Faisal Lodhi is a Pakistani developer specializing in AI-integrated applications and full-stack solutions. With expertise in Python, Django, Flask, and ASP.NET Core, he designs systems that combine semantic search (FAISS, Sentence-Transformers) and LLMs (GroqCloud, Ollama) with scalable architectures and user-centric interfaces.  \n\n**Key Projects**  \n1. **Talk with Your PDF**: Built a Django app using OCR (pytesseract), \"smart\" text chunking, and FAISS vector search to generate RAG-based answers via Gemma2-9b-it LLM. Achieves millisecond response times.  \n2. **University Assistant**: Flask-based tool with MiniLM embeddings for semantic retrieval and Ollama’s DeepSeek-R1 LLM for structured answers. Includes live CSV feedback loops.  \n3. **Car Parts E-commerce**: Full-stack Django platform with auth, cart/order workflows, and admin dashboards.  \n4. **Task Management System**: ASP.NET Core CRUD app with MySQL and cURL API integration for user management.  \n\n**Technical Expertise**  \n- **Frameworks**: Django, Flask, ASP.NET Core  \n- **AI/ML**: FAISS, Sentence-Transformers (mpnet, MiniLM), RAG, LLMs (GroqCloud, Ollama)  \n- **Tools**: Git, Docker, Firebase  \n- **Languages**: Python, C#, JavaScript, SQL  \n\n**Education**  \n- **BSc Computer Science**: SZABIST Islamabad (2020–2024)  \n- **Agentic AI Certification**: Air University (Ongoing)  \n- **Cyber Security Training**: NAVTCC (Ongoing)  \n\n**Additional Skills**  \n- Proficient in HTML/CSS, Bootstrap, Postgres, and Java.  \n- Languages: Urdu (native), English.  \n\n**Deployment & Testing**  \nConfigured WSGI servers, unit/integration testing (Django apps), and session-based workflows for scalable production.  \n\n---  \n**Word count**: ~200 | **Focus**: Technical depth, project highlights, and AI/ML integration.",
+    "word_count": 726,
+    "provider": "openrouter",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\c79e116c5cb049ca99bae28740f1f842\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

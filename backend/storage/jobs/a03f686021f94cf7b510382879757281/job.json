@@ -1,0 +1,38 @@
+{
+  "job_id": "a03f686021f94cf7b510382879757281",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "This document emphasizes the critical role of Level 1 (L1) support and networking in maintaining reliable IT operations. L1 support serves as the first point of contact for technical issues, handling common problems and escalating complex ones. Networking ensures seamless data delivery and connectivity across various environments. The document highlights the importance of collaboration between L1 support and networking teams for faster issue resolution, proactive monitoring, and enhanced security. It suggests implementing standard operating procedures, tiered escalation matrices, and centralized knowledge bases, supported by appropriate tools and technologies, to improve overall IT efficiency and user experience."
+      }
+    ],
+    "synthesized": "This document emphasizes the critical role of Level 1 (L1) support and networking in maintaining reliable IT operations. L1 support serves as the first point of contact for technical issues, handling common problems and escalating complex ones. Networking ensures seamless data delivery and connectivity across various environments. The document highlights the importance of collaboration between L1 support and networking teams for faster issue resolution, proactive monitoring, and enhanced security. It suggests implementing standard operating procedures, tiered escalation matrices, and centralized knowledge bases, supported by appropriate tools and technologies, to improve overall IT efficiency and user experience.",
+    "word_count": 1346,
+    "provider": "gemini",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\a03f686021f94cf7b510382879757281\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "short",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "short",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "gemini"
+  },
+  "error": null
+}

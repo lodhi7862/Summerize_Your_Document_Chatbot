@@ -1,0 +1,38 @@
+{
+  "job_id": "8dd4a625cdd346dfb2617cfd0d61b65f",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "**Structured Summary**  \n\n**Overview**  \nM Faisal Lodhi is a Python developer specializing in AI-driven applications and full-stack solutions. With expertise in frameworks like Django, Flask, and ASP.NET Core, he builds scalable systems integrating OCR, vector search (FAISS), and LLMs (GroqCloud, Ollama), alongside robust e-commerce platforms and feedback-driven workflows.  \n\n**Professional Experience**  \n1. **Predictive-lab (Junior Developer, 2024–Current)**  \n   - **Talk with Your PDF**: Django-based chatbot using OCR (pytesseract), text chunking, FAISS indexing (all-mpnet-base-v2), and GroqCloud LLM for answer generation.  \n   - **University Assistant**: Flask app with Sentence-Transformer (MiniLM) retrieval, Ollama LLM for structured answers, and CSV-based user feedback logging.  \n   - **Car Parts E-commerce**: Full-stack Django platform with auth, cart/order systems, and admin dashboards.  \n\n2. **Zong HQ CMPak (Software Developer, 2024)**  \n   - Built ASP.NET Core CRUD apps (MySQL, EF Core) including a cURL-based PhotoDownloader for image retrieval.  \n\n**Technical Skills**  \n- **Languages**: Python, C#, JavaScript, SQL, HTML/CSS, C/C++, Java  \n- **Frameworks/Tools**: Django, Flask, ASP.NET Core, Entity Framework, Git, Firebase, Docker  \n- **AI/ML**: FAISS, Sentence-Transformers, GroqCloud, Ollama, PyTorch (implied via LLM use)  \n\n**Education & Training**  \n- **BSc Computer Science** (SZABIST Islamabad, 2020–2024)  \n- **Ongoing Certifications**: Agentic AI (Air University), Cyber Security (NAVTCC EQF 3)  \n\n**Projects**  \n- **AR-Based Kids Dictionary**: Unity/C# project with Firebase integration.  \n- **Self-Developed Tools**: AI automation (Selenium) and HTML/CSS/JS e-commerce sites.  \n\n**Conclusion**  \nLodhi combines technical depth in AI, full-stack development, and database management to deliver scalable, user-centric solutions. His focus on clean architecture, iterative feedback (e.g., CSV logging), and integration of cutting-edge tools (LLMs, FAISS) positions him as a versatile developer for complex technical challenges."
+      }
+    ],
+    "synthesized": "**Structured Summary**  \n\n**Overview**  \nM Faisal Lodhi is a Python developer specializing in AI-driven applications and full-stack solutions. With expertise in frameworks like Django, Flask, and ASP.NET Core, he builds scalable systems integrating OCR, vector search (FAISS), and LLMs (GroqCloud, Ollama), alongside robust e-commerce platforms and feedback-driven workflows.  \n\n**Professional Experience**  \n1. **Predictive-lab (Junior Developer, 2024–Current)**  \n   - **Talk with Your PDF**: Django-based chatbot using OCR (pytesseract), text chunking, FAISS indexing (all-mpnet-base-v2), and GroqCloud LLM for answer generation.  \n   - **University Assistant**: Flask app with Sentence-Transformer (MiniLM) retrieval, Ollama LLM for structured answers, and CSV-based user feedback logging.  \n   - **Car Parts E-commerce**: Full-stack Django platform with auth, cart/order systems, and admin dashboards.  \n\n2. **Zong HQ CMPak (Software Developer, 2024)**  \n   - Built ASP.NET Core CRUD apps (MySQL, EF Core) including a cURL-based PhotoDownloader for image retrieval.  \n\n**Technical Skills**  \n- **Languages**: Python, C#, JavaScript, SQL, HTML/CSS, C/C++, Java  \n- **Frameworks/Tools**: Django, Flask, ASP.NET Core, Entity Framework, Git, Firebase, Docker  \n- **AI/ML**: FAISS, Sentence-Transformers, GroqCloud, Ollama, PyTorch (implied via LLM use)  \n\n**Education & Training**  \n- **BSc Computer Science** (SZABIST Islamabad, 2020–2024)  \n- **Ongoing Certifications**: Agentic AI (Air University), Cyber Security (NAVTCC EQF 3)  \n\n**Projects**  \n- **AR-Based Kids Dictionary**: Unity/C# project with Firebase integration.  \n- **Self-Developed Tools**: AI automation (Selenium) and HTML/CSS/JS e-commerce sites.  \n\n**Conclusion**  \nLodhi combines technical depth in AI, full-stack development, and database management to deliver scalable, user-centric solutions. His focus on clean architecture, iterative feedback (e.g., CSV logging), and integration of cutting-edge tools (LLMs, FAISS) positions him as a versatile developer for complex technical challenges.",
+    "word_count": 726,
+    "provider": "openrouter",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\8dd4a625cdd346dfb2617cfd0d61b65f\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

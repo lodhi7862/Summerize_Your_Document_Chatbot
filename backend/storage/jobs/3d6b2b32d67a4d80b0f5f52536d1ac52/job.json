@@ -1,0 +1,38 @@
+{
+  "job_id": "3d6b2b32d67a4d80b0f5f52536d1ac52",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "L1 Support and Networking: The Foundation of Reliable IT Operations In an era where business continuity depends on uninterrupted connectivity and prompt problem resolution, Level 1 (L1) support and networking form the essential foundation of any resilient IT environment. For organizations that aim to minimize downtime, maintain productivity, and deliver consistent user experience, investing in competent L1 teams and robust networking practices isn’t optional—it’s strategic. At FingTap Solutions, we design and operate support and network frameworks that keep systems available, secure, and scalable. What is L1 Support? Level 1 support is the first line of defense for users facing technical issues. L1 technicians are responsible for receiving incoming requests, diagnosing basic problems, and "
+      }
+    ],
+    "synthesized": "L1 Support and Networking: The Foundation of Reliable IT Operations In an era where business continuity depends on uninterrupted connectivity and prompt problem resolution, Level 1 (L1) support and networking form the essential foundation of any resilient IT environment. For organizations that aim to minimize downtime, maintain productivity, and deliver consistent user experience, investing in competent L1 teams and robust networking practices isn’t optional—it’s strategic. At FingTap Solutions, we design and operate support and network frameworks that keep systems available, secure, and scalable. What is L1 Support? Level 1 support is the first line of defense for users facing technical issues. L1 technicians are responsible for receiving incoming requests, diagnosing basic problems, and ",
+    "word_count": 1346,
+    "provider": "fallback",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\3d6b2b32d67a4d80b0f5f52536d1ac52\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "fallback"
+  },
+  "error": null
+}

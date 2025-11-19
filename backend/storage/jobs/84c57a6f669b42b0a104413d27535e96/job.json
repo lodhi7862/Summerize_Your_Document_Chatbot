@@ -1,0 +1,46 @@
+{
+  "job_id": "84c57a6f669b42b0a104413d27535e96",
+  "filename": "JAAI-V3N2-41.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "structured",
+    "sections": [
+      {
+        "title": "Part 1",
+        "content": "Difference between Traditional AI and Agentic AI AI Tools for Agentic AI Key Attributes Traditional AI Agentic AI Agentic AI Capabilities Agentic AI Advantages • Breaking complex problems into manageable steps • Time-saving in Recognizes • Evaluate multiple decision-making complex Advanced Follows potential solutions GitHub Copilot, • Enhanced scenarios and Reasoning & predefined • Consider long-term Tabnine, IBM problem-solving develops Planning pathways implications of Watson capabilities multi-step decisions • Improved strategies • Adapt plans based on strategic planning changing circumstances • Understands broader business context and goals • Increased • Takes initiative to Actively works efficiency solve problems Proactive, Goal- towards Salesforce Einstein, • Proactive Responds to proactively Oriented achieving OpenAI’s GPT-4, problem-solving inputs • Makes independent Intelligence defined Microsoft Copilot • Goal alignment decisions aligned objectives and with objectives prioritization • Balances multiple priorities and constraints • Learns from outcomes of its decisions • Enhanced • Refines strategies adaptability Continuous Limited to Evolves based on performance TensorFlow, • Continuous Self-Learning & pattern through data PyTorch, DataRobot improvement Adaptation recognition experience • Adapts to changing • Better decision- business conditions making • Improves decision- making over time • Interfaces with multiple business systems • Seamless • Coordinates with Integrates collaboration Effortless human teams Operates within deeply with • Transparency in Integration and effectively Asana, Monday.com, defined existing actions Human • Maintains Jira workflows enterprise • Enhanced Collaboration transparency in systems integration with decision-making existing systems • Provides clear reasoning for its actions Table 1 illustrates the key differences between Traditional AI and Agentic AI, highlighting their respective capabilities and advantages. Matrices of A"
+      },
+      {
+        "title": "Part 2",
+        "content": "Agentic AI Performance across Different Organizational Sizes Organization Size Average Implementation Time (weeks) Success Rate (%) Small (<100 employees) 4.2 ± 0.8 92.3 Medium (100–1000 employees) 6.8 ± 1.2 88.7 Large (>1000 employees) 9.5 ± 1.7 85.1 Table 4 illustrates the correlation between organization size, average implementation time, and success rate for adopting Agentic AI solutions. Challenges in Implementing Agentic AI in Organizations Challenge Percentage of Organizations (%) Data Privacy 78 Integration 62 Skill Gap 55 Ethical Considerations 47 Table 5 presents the key challenges faced by organizations when implementing Agentic AI solutions, along with the percentage of organizations experiencing each challenge."
+      },
+      {
+        "title": "Part 3",
+        "content": "Retrieved from https://www.synechron.com/en-au/insight/agentic-ai-new-frontier-generative-ai [7] IBM. Retrieved from https://www.businesswire.com/news/home/20250205630017/en/martini.ai-Launches- Agentic-AI-Company-Research-to-Deliver-Comprehensive-Credit-Insights-at-a-Glance [11] Ng, A."
+      }
+    ],
+    "synthesized": "Difference between Traditional AI and Agentic AI AI Tools for Agentic AI Key Attributes Traditional AI Agentic AI Agentic AI Capabilities Agentic AI Advantages • Breaking complex problems into manageable steps • Time-saving in Recognizes • Evaluate multiple decision-making complex Advanced Follows potential solutions GitHub Copilot, • Enhanced scenarios and Reasoning & predefined • Consider long-term Tabnine, IBM problem-solving develops Planning pathways implications of Watson capabilities multi-step decisions • Improved strategies • Adapt plans based on strategic planning changing circumstances • Understands broader business context and goals • Increased • Takes initiative to Actively works efficiency solve problems Proactive, Goal- towards Salesforce Einstein, • Proactive Responds to proactively Oriented achieving OpenAI’s GPT-4, problem-solving inputs • Makes independent Intelligence defined Microsoft Copilot • Goal alignment decisions aligned objectives and with objectives prioritization • Balances multiple priorities and constraints • Learns from outcomes of its decisions • Enhanced • Refines strategies adaptability Continuous Limited to Evolves based on performance TensorFlow, • Continuous Self-Learning & pattern through data PyTorch, DataRobot improvement Adaptation recognition experience • Adapts to changing • Better decision- business conditions making • Improves decision- making over time • Interfaces with multiple business systems • Seamless • Coordinates with Integrates collaboration Effortless human teams Operates within deeply with • Transparency in Integration and effectively Asana, Monday.com, defined existing actions Human • Maintains Jira workflows enterprise • Enhanced Collaboration transparency in systems integration with decision-making existing systems • Provides clear reasoning for its actions Table 1 illustrates the key differences between Traditional AI and Agentic AI, highlighting their respective capabilities and advantages. Matrices of A",
+    "word_count": 3670,
+    "provider": "openrouter",
+    "chunk_count": 3,
+    "section_count": 3
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\84c57a6f669b42b0a104413d27535e96\\JAAI-V3N2-41.pdf",
+    "stored_filename": "JAAI-V3N2-41.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 1.21,
+    "summary_mode": "structured",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "structured",
+      "provider": "auto"
+    },
+    "word_count": 3670,
+    "page_count": 9,
+    "chunk_count": 3,
+    "summary_strategy": "structured",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

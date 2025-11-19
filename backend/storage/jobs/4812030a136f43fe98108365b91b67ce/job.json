@@ -1,0 +1,38 @@
+{
+  "job_id": "4812030a136f43fe98108365b91b67ce",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "ABOUT ME A hands‑on developer who’s turned complex problems into sleek products—whether that’s a PDF‑chatbot that OCRs, chunks, embeds, and RAGs answers in milliseconds; a Flask‑based campus assistant pairing sentence‑transformer retrieval with an Ollama LLM and live feedback loop; or a full‑stack Django Projects complete with auth, cart, orders, and admin dashboards. I thrive on weaving clean architecture, AI‑powered search (FAISS, mpnet, MiniLM), and user‑centric UIs into battle‑tested solutions that just work—and scale. WORK EXPERIENCE  Predictive-lab – Islamabad, Pakistan  City: Islamabad |  Country: Pakistan  Junior Develpor  [ 01/10/2024 – Current ]  Project 1: Talk with Your PDF Framework & Language: Django (Python 3. 10) OCR & Text Extraction: pdf2image → page images → pytesseract"
+      }
+    ],
+    "synthesized": "ABOUT ME A hands‑on developer who’s turned complex problems into sleek products—whether that’s a PDF‑chatbot that OCRs, chunks, embeds, and RAGs answers in milliseconds; a Flask‑based campus assistant pairing sentence‑transformer retrieval with an Ollama LLM and live feedback loop; or a full‑stack Django Projects complete with auth, cart, orders, and admin dashboards. I thrive on weaving clean architecture, AI‑powered search (FAISS, mpnet, MiniLM), and user‑centric UIs into battle‑tested solutions that just work—and scale. WORK EXPERIENCE  Predictive-lab – Islamabad, Pakistan  City: Islamabad |  Country: Pakistan  Junior Develpor  [ 01/10/2024 – Current ]  Project 1: Talk with Your PDF Framework & Language: Django (Python 3. 10) OCR & Text Extraction: pdf2image → page images → pytesseract",
+    "word_count": 726,
+    "provider": "fallback",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\4812030a136f43fe98108365b91b67ce\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "fallback"
+  },
+  "error": null
+}
