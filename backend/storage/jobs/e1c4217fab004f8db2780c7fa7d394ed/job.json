@@ -1,0 +1,20 @@
+{
+  "job_id": "e1c4217fab004f8db2780c7fa7d394ed",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "error",
+  "progress": 100,
+  "summary": null,
+  "metadata": {
+    "file_path": "storage\\jobs\\e1c4217fab004f8db2780c7fa7d394ed\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    }
+  },
+  "error": "Unable to extract text from Muhammad Faisal Lodhi.pdf. The file may be corrupted, password-protected, or contain only images. File size: 108593 bytes"
+}

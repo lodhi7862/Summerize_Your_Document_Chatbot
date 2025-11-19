@@ -1,0 +1,22 @@
+{
+  "job_id": "f5986b09db3e4e3baca43a09b80f77cc",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "error",
+  "progress": 100,
+  "summary": null,
+  "metadata": {
+    "file_path": "storage\\jobs\\f5986b09db3e4e3baca43a09b80f77cc\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3
+  },
+  "error": "Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/models/gemini-2.0-flash:generateContent?key=AIzaSyA4qARyMiiga-AVaGSZFww6CsoTvCoadkQ'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+}

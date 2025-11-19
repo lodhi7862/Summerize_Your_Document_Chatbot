@@ -1,0 +1,38 @@
+{
+  "job_id": "baa94ee5d3fd420b9207a051f300e2f2",
+  "filename": "test_long_upload.txt",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "Please produce a very short summary of the following text in 3–6 sentences (approximately 50–90 words). Be concise and only include the most important points. Do not add new information or details not present in the text. Merge the following chunk summaries into a single 3-6 sentence concise summary: Summarize this chunk in 1-2 sentences, focusing on the most important points: This is a sample sentence about the document content. This is a sample sentence about the document content. This is a sample sentence about the document content"
+      }
+    ],
+    "synthesized": "Please produce a very short summary of the following text in 3–6 sentences (approximately 50–90 words). Be concise and only include the most important points. Do not add new information or details not present in the text. Merge the following chunk summaries into a single 3-6 sentence concise summary: Summarize this chunk in 1-2 sentences, focusing on the most important points: This is a sample sentence about the document content. This is a sample sentence about the document content. This is a sample sentence about the document content",
+    "word_count": 27000,
+    "provider": "fallback",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\baa94ee5d3fd420b9207a051f300e2f2\\test_long_upload.txt",
+    "stored_filename": "test_long_upload.txt",
+    "content_type": "text/plain",
+    "size_mb": 0.15,
+    "summary_mode": "short",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "short",
+      "provider": "auto"
+    },
+    "word_count": 27000,
+    "page_count": null,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "fallback"
+  },
+  "error": null
+}

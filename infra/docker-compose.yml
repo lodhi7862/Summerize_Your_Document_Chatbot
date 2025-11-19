@@ -1,0 +1,66 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ../backend
+    env_file:
+      - ../backend/env.example
+    environment:
+      - STORAGE_ROOT=/data/storage
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ../backend/app:/app/app
+      - backend_storage:/data/storage
+    ports:
+      - "8000:8000"
+    depends_on:
+      - redis
+
+  worker:
+    build:
+      context: ../backend
+    command: celery -A app.workers.celery_app.celery_app worker --loglevel=info
+    environment:
+      - STORAGE_ROOT=/data/storage
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ../backend/app:/app/app
+      - backend_storage:/data/storage
+    depends_on:
+      - backend
+      - redis
+
+  frontend:
+    build:
+      context: ../frontend
+    command: npm run dev -- --host 0.0.0.0 --port 5173
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  minio:
+    image: minio/minio:latest
+    profiles: ["minio"]
+    environment:
+      - MINIO_ROOT_USER=docsummarize
+      - MINIO_ROOT_PASSWORD=docsummarize123
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+volumes:
+  backend_storage:
+  minio_data:
+

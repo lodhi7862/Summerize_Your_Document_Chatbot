@@ -1,0 +1,38 @@
+{
+  "job_id": "ef5a67477fb64879b26d02732d5efcac",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "short",
+    "sections": [
+      {
+        "title": "Summary",
+        "content": "**STRUCTURED SUMMARY**  \n*(~250 words)*  \n\n**Overview**  \nA Python-focused developer specializing in AI-powered solutions and full-stack web applications. Core expertise in semantic search (FAISS, Sentence-Transformers), RAG architecture, and Django/Flask development. Builds scalable systems with attention to clean code and user-centric design.  \n\n**Key Projects & Work Experience**  \n1. **Predictive-lab (Junior Developer, 2024–Current)**  \n   - *Talk with Your PDF*: Django-based PDF chatbot using OCR (pytesseract), chunking, MPNet embeddings, FAISS search, and GroqCloud’s Gemma-2B for answers.  \n   - *University Assistant*: Flask app combining MiniLM-L6-v2 semantic search with Ollama’s DeepSeek-R1 LLM and live feedback loops via CSV logging.  \n   - *Car Parts E-commerce*: Django platform with auth, product/cart management, and admin dashboards.  \n\n2. **Zong HQ CMPak (Software Developer, 2024)**  \n   - *Task Management System*: ASP.NET Core CRUD app (C#, MySQL, EF Core) with cURL API integration.  \n   - *PhotoDownloader*: cURL-based image fetcher via ASP.NET Core Razor Pages.  \n\n3. **Self-Developed Projects (2024–Current)**  \n   - AI automation (Selenium for restaurant data scraping).  \n   - HTML/CSS/JS e-commerce site.  \n\n4. **Academic Project (Szabist Islamabad, 2022–2023)**  \n   - *AR-Based Kids Dictionary*: Unity 3D/C# tool integrated with Firebase.  \n\n**Education & Ongoing Training**  \n- **Bachelors in Computer Science** (SZABIST Islamabad, 2020–2024)  \n- **Agentic AI** (Air University, 2024–Current)  \n- **Cyber Security** (NAVTCC, 2025–Current)  \n\n**Technical Skills**  \n- **Languages**: Python, C#, C++, JavaScript, SQL, Java  \n- **Frameworks**: Django, Flask, ASP.NET Core, Bootstrap  \n- **AI/ML**: FAISS, Sentence-Transformers, RAG, Ollama  \n- **Tools**: Git, Firebase, MySQL, PostgreSQL  \n\n**Languages**  \n包括英语（流利）和乌尔都语（母语）。  \n\n---  \n*Note: Date inconsistencies (e.g., future work dates in 2024/2025) are preserved as written in the original text.*"
+      }
+    ],
+    "synthesized": "**STRUCTURED SUMMARY**  \n*(~250 words)*  \n\n**Overview**  \nA Python-focused developer specializing in AI-powered solutions and full-stack web applications. Core expertise in semantic search (FAISS, Sentence-Transformers), RAG architecture, and Django/Flask development. Builds scalable systems with attention to clean code and user-centric design.  \n\n**Key Projects & Work Experience**  \n1. **Predictive-lab (Junior Developer, 2024–Current)**  \n   - *Talk with Your PDF*: Django-based PDF chatbot using OCR (pytesseract), chunking, MPNet embeddings, FAISS search, and GroqCloud’s Gemma-2B for answers.  \n   - *University Assistant*: Flask app combining MiniLM-L6-v2 semantic search with Ollama’s DeepSeek-R1 LLM and live feedback loops via CSV logging.  \n   - *Car Parts E-commerce*: Django platform with auth, product/cart management, and admin dashboards.  \n\n2. **Zong HQ CMPak (Software Developer, 2024)**  \n   - *Task Management System*: ASP.NET Core CRUD app (C#, MySQL, EF Core) with cURL API integration.  \n   - *PhotoDownloader*: cURL-based image fetcher via ASP.NET Core Razor Pages.  \n\n3. **Self-Developed Projects (2024–Current)**  \n   - AI automation (Selenium for restaurant data scraping).  \n   - HTML/CSS/JS e-commerce site.  \n\n4. **Academic Project (Szabist Islamabad, 2022–2023)**  \n   - *AR-Based Kids Dictionary*: Unity 3D/C# tool integrated with Firebase.  \n\n**Education & Ongoing Training**  \n- **Bachelors in Computer Science** (SZABIST Islamabad, 2020–2024)  \n- **Agentic AI** (Air University, 2024–Current)  \n- **Cyber Security** (NAVTCC, 2025–Current)  \n\n**Technical Skills**  \n- **Languages**: Python, C#, C++, JavaScript, SQL, Java  \n- **Frameworks**: Django, Flask, ASP.NET Core, Bootstrap  \n- **AI/ML**: FAISS, Sentence-Transformers, RAG, Ollama  \n- **Tools**: Git, Firebase, MySQL, PostgreSQL  \n\n**Languages**  \n包括英语（流利）和乌尔都语（母语）。  \n\n---  \n*Note: Date inconsistencies (e.g., future work dates in 2024/2025) are preserved as written in the original text.*",
+    "word_count": 726,
+    "provider": "openrouter",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\ef5a67477fb64879b26d02732d5efcac\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "short",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "short",
+      "provider": "auto"
+    },
+    "word_count": 726,
+    "page_count": 3,
+    "chunk_count": 1,
+    "summary_strategy": "short",
+    "summary_provider": "openrouter"
+  },
+  "error": null
+}

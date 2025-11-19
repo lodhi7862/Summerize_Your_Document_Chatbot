@@ -1,0 +1,38 @@
+{
+  "job_id": "1a4a0c0d52f0458eb24600dcc4eb3bc5",
+  "filename": "L1_Support_and_Networking.pdf",
+  "status": "completed",
+  "progress": 100,
+  "summary": {
+    "strategy": "structured",
+    "sections": [
+      {
+        "title": "Part 1",
+        "content": "L1 Support and Networking: The Foundation of Reliable IT Operations In an era where business continuity depends on uninterrupted connectivity and prompt problem resolution, Level 1 (L1) support and networking form the essential foundation of any resilient IT environment. Why L1 Support and Networking Must Work Together L1 support and networking are often seen as separate disciplines—but their close collaboration is essential."
+      }
+    ],
+    "synthesized": "L1 Support and Networking: The Foundation of Reliable IT Operations In an era where business continuity depends on uninterrupted connectivity and prompt problem resolution, Level 1 (L1) support and networking form the essential foundation of any resilient IT environment. Why L1 Support and Networking Must Work Together L1 support and networking are often seen as separate disciplines—but their close collaboration is essential.",
+    "word_count": 1346,
+    "provider": "fallback",
+    "chunk_count": 1,
+    "section_count": 1
+  },
+  "metadata": {
+    "file_path": "storage\\jobs\\1a4a0c0d52f0458eb24600dcc4eb3bc5\\L1_Support_and_Networking.pdf",
+    "stored_filename": "L1_Support_and_Networking.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "structured",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "structured",
+      "provider": "auto"
+    },
+    "word_count": 1346,
+    "page_count": 6,
+    "chunk_count": 1,
+    "summary_strategy": "structured",
+    "summary_provider": "fallback"
+  },
+  "error": null
+}

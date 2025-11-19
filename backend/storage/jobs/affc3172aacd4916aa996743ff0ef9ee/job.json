@@ -1,0 +1,20 @@
+{
+  "job_id": "affc3172aacd4916aa996743ff0ef9ee",
+  "filename": "Muhammad Faisal Lodhi.pdf",
+  "status": "pending",
+  "progress": 0,
+  "summary": null,
+  "metadata": {
+    "file_path": "storage\\jobs\\affc3172aacd4916aa996743ff0ef9ee\\Muhammad Faisal Lodhi.pdf",
+    "stored_filename": "Muhammad Faisal Lodhi.pdf",
+    "content_type": "application/pdf",
+    "size_mb": 0.1,
+    "summary_mode": "adaptive",
+    "model_provider": "auto",
+    "preferences": {
+      "summary_mode": "adaptive",
+      "provider": "auto"
+    }
+  },
+  "error": null
+}
